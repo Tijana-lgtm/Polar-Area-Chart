@@ -1,4 +1,4 @@
-const ctx = document.querySelector('#myChart'); // <- mora da postoji!
+const ctx = document.querySelector('#myChart');
 
 new Chart(ctx, {
   type: 'bar',
